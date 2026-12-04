@@ -1,5 +1,3 @@
 ## ¿Por qué usar etiquetas?
 
-Para que el **intérprete** - el programa que ejecuta el código - lo interprete como código y no como texto normal, es necesario envolver cualquier código en PHP con la construcción `<?php ?>`. Esta es una característica de este lenguaje de programación.
-
-`<?php` es la etiqueta de apertura y `?>` es la etiqueta de cierre. PHP permite no especificar la parte de cierre `?>`. Y la guía de estilo de código PSR-12 prohíbe su especificación.
+Para que el **intérprete**, el programa que ejecuta el código, lo trate como código PHP, el código empieza con la etiqueta de apertura `<?php`. Su pareja, la etiqueta de cierre `?>`, no siempre hace falta. Si un archivo contiene solo código PHP, la etiqueta de cierre no se escribe. PHP lo permite, y los programadores de PHP acordaron no escribir la etiqueta de cierre en estos archivos. Conoceremos las reglas de estilo del código más adelante, en la lección sobre el linter. La etiqueta de cierre hace falta cuando el código PHP se inserta en otro texto, por ejemplo al crear páginas web. En ese caso, un mismo archivo puede tener varios pares de etiquetas.
