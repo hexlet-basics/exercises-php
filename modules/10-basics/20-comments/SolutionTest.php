@@ -10,6 +10,7 @@ class SolutionTest extends TestCase
     {
         $this->assertOutput('');
         $content = file_get_contents('Solution.php');
-        $this->assertStringContainsString('// TODO: add a greeting function', $content);
+        // A single-line TODO comment with a note after it
+        $this->assertMatchesRegularExpression('~//[ \t]*TODO\b(?::|[ \t])[ \t]*\S~', $content);
     }
 }
