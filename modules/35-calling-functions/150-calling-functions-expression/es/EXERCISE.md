@@ -5,4 +5,4 @@ First: H
 Last: !
 ```
 
-Intenta crear solo una variable, en la que se almacene de inmediato el texto necesario antes de imprimirlo en pantalla. En esta lección, estamos practicando la habilidad de construir una expresión compuesta.
+Reúne todo el texto necesario en una sola variable nueva y muéstrala en pantalla. No hace falta crear otras variables además de ella y `$text`. En esta lección, estamos practicando la habilidad de construir una expresión compuesta.

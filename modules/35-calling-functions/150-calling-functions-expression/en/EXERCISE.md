@@ -5,4 +5,4 @@ First: H
 Last: !
 ```
 
-Try to create only one variable, into which the necessary text is written right away before printing it to the screen. In this lesson, we are practicing the skill of assembling a compound expression.
+Put all the required text into one new variable and print it. You don't need any other variables besides it and `$text`. In this lesson, we are practicing the skill of assembling a compound expression.
