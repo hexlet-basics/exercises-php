@@ -2,6 +2,9 @@
 name: Operator precedence
 tips:
   - >
+    Division is performed before addition. Without parentheses, only the cost of
+    the drinks is divided by 5.
+  - >
     [Operator
     precedence](https://www.php.net/manual/en/language.operators.precedence.php)
 definitions:
